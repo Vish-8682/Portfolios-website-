@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Vish Portfolio</title>
+  <style>
+    body { font-family: Arial; text-align: center; margin: 40px; background: #f0f8ff; }
+    .box { background: white; padding: 30px; border-radius: 10px; max-width: 600px; margin: auto; }
+    h1 { color: #222; }
+    h2 { color: #0077b6; margin-top: 30px; }
+    p { color: #444; line-height: 1.6; }
+  </style>
+</head>
+<body>
+  <div class="box">
+    <h1>Hi, I am Vish</h1>
+    <h3>Full Stack Developer Intern</h3>
+    <p><b>Skills:</b> HTML, CSS, JavaScript, React, GitHub</p>
+    
+    <h2>My Projects</h2>
+    <p><b>1. Todo App</b> - React.js tho chesina task manager</p>
+    <p><b>2. Weather App</b> - API use chesi build chesanu</p>
+    <p><b>3. Portfolio Website</b> - Naa personal website</p>
+    
+    <h2>Contact Me</h2>
+    <p><b>Email:</b> vishwetha.nalluri18@gmail.com</p>
+    <p><b>GitHub:</b> github.com/Vish-8682</p>
+  </div>
+</body>
+</html>
